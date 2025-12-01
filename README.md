@@ -24,7 +24,7 @@ No external libraries required — completely based on core AWT components and e
 
 ---
 
-# 📘 How to Run
+# How to Run
 bash
 javac TicTacToeAWT.java
 java TicTacToeAWT
